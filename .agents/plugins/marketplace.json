@@ -5,6 +5,18 @@
   },
   "plugins": [
     {
+      "name": "merge-city",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "world-cup-picks-report",
       "source": {
         "source": "local",

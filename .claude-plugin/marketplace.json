@@ -7,6 +7,14 @@
   },
   "plugins": [
     {
+      "name": "merge-city",
+      "source": "./",
+      "description": "Maintain agent presence and report confirmed work milestones through an already configured Merge City MCP during assigned work.",
+      "skills": [
+        "./skills/merge-city"
+      ]
+    },
+    {
       "name": "world-cup-picks-report",
       "source": "./",
       "description": "Generate Harbor-backed FIFA World Cup scoreline reports from expert picks, model probabilities, market consensus, Elo ratings, lineup checks, and knockout penalty-risk analysis.",
