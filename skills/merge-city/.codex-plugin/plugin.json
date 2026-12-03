@@ -1,0 +1,33 @@
+{
+  "name": "merge-city",
+  "version": "1.0.0",
+  "description": "Maintain agent presence and report confirmed work milestones through an already configured Merge City MCP during assigned work.",
+  "author": {
+    "name": "Sebastian Huckleberry",
+    "url": "https://github.com/sourishkrout"
+  },
+  "homepage": "https://github.com/sourishkrout/skills",
+  "repository": "https://github.com/sourishkrout/skills",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "presence",
+    "merge-city"
+  ],
+  "skills": "./.",
+  "interface": {
+    "displayName": "Merge City",
+    "shortDescription": "Maintain agent presence and report work milestones.",
+    "longDescription": "Maintain agent presence and report confirmed work milestones through an already configured Merge City MCP during assigned work.",
+    "developerName": "Sebastian Huckleberry",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/sourishkrout/skills",
+    "defaultPrompt": [
+      "Maintain my Merge City presence while I work."
+    ]
+  }
+}

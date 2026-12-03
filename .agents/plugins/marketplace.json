@@ -8,7 +8,7 @@
       "name": "merge-city",
       "source": {
         "source": "local",
-        "path": "./"
+        "path": "./skills/merge-city"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -20,7 +20,7 @@
       "name": "world-cup-picks-report",
       "source": {
         "source": "local",
-        "path": "./"
+        "path": "./skills/world-cup-picks-report"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -32,7 +32,7 @@
       "name": "bundesliga-fantasy-trader",
       "source": {
         "source": "local",
-        "path": "./"
+        "path": "./skills/bundesliga-fantasy-trader"
       },
       "policy": {
         "installation": "AVAILABLE",
