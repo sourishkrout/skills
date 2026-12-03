@@ -26,6 +26,7 @@ Call `district_moment` after:
 - Opening a PR: `FILED`.
 - Observing its CI/tests fail: `FAILED`.
 - Merging it: `MERGED`.
+- Pushing to `main`: `SHIPPED`.
 - Completing a deployment: `SHIPPED`.
 
 Report only your own work and confirmed outcomes. Generate a unique `eventId` for each event and reuse it unchanged on retries. Include available PR details or `deployTarget`.
