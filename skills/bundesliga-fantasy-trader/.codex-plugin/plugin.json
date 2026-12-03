@@ -1,0 +1,33 @@
+{
+  "name": "bundesliga-fantasy-trader",
+  "version": "1.0.0",
+  "description": "Research and manage Bundesliga Fantasy squads, transfers, formations, Top 11 lineups, star picks, budgets, and deadline checks.",
+  "author": {
+    "name": "Sebastian Huckleberry",
+    "url": "https://github.com/sourishkrout"
+  },
+  "homepage": "https://github.com/sourishkrout/skills",
+  "repository": "https://github.com/sourishkrout/skills",
+  "license": "MIT",
+  "keywords": [
+    "bundesliga",
+    "fantasy",
+    "soccer",
+    "football"
+  ],
+  "skills": "./.",
+  "interface": {
+    "displayName": "Bundesliga Fantasy Trader",
+    "shortDescription": "Research and manage Bundesliga Fantasy squads.",
+    "longDescription": "Research and manage Bundesliga Fantasy squads, transfers, formations, Top 11 lineups, star picks, budgets, and deadline checks.",
+    "developerName": "Sebastian Huckleberry",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://github.com/sourishkrout/skills",
+    "defaultPrompt": [
+      "Review my Bundesliga Fantasy squad before the deadline."
+    ]
+  }
+}

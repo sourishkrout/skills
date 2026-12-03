@@ -21,7 +21,15 @@ runme eval view
 
 ## Use a skill
 
-Install `world-cup-picks-report` globally from this repo:
+Choose a skill from this repo:
+
+| Skill | Purpose |
+| --- | --- |
+| `merge-city` | Maintain agent presence and report confirmed work milestones in Merge City |
+| `world-cup-picks-report` | Generate World Cup scoreline reports |
+| `bundesliga-fantasy-trader` | Research and manage Bundesliga Fantasy squads |
+
+Install a skill globally (replace the name to select another skill):
 
 ```sh
 npx skills add -g https://github.com/sourishkrout/skills --skill world-cup-picks-report
@@ -31,8 +39,19 @@ Or add it through the Claude Code marketplace:
 
 ```text
 /plugin marketplace add sourishkrout/skills
+/plugin install merge-city@sourishkrout-skills
 /plugin install world-cup-picks-report@sourishkrout-skills
+/plugin install bundesliga-fantasy-trader@sourishkrout-skills
 ```
+
+Install only the plugins you want. Each marketplace entry points to its own
+`skills/<name>/` directory, which contains the skill and separate Claude Code
+and Codex plugin manifests. The repository root is a marketplace, with no
+single-plugin manifest. Both catalogs (`.claude-plugin/marketplace.json` and
+`.agents/plugins/marketplace.json`) list the same independent plugins.
+
+The Codex manifests use `"skills": "./."` to scan the plugin root. Codex
+rejects `"./"` as an empty component path; the trailing `.` is required.
 
 ---
 
@@ -42,9 +61,13 @@ Everything below is for running, promoting, and deploying the evals locally.
 
 Runme's eval workflow is documented at <https://docs.runme.dev/eval/>.
 
-Current skill:
+Skills:
 
+- `merge-city` in `skills/merge-city`
 - `world-cup-picks-report` in `skills/world-cup-picks-report`
+- `bundesliga-fantasy-trader` in `skills/bundesliga-fantasy-trader`
+
+The eval commands below use `world-cup-picks-report` as an example.
 
 ### Run the evals
 

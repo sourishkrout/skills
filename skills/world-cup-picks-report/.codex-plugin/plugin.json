@@ -1,6 +1,6 @@
 {
   "name": "world-cup-picks-report",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Generate Harbor-backed FIFA World Cup scoreline reports from expert picks, model probabilities, market consensus, Elo ratings, lineup checks, and knockout penalty-risk analysis.",
   "author": {
     "name": "Sebastian Huckleberry",
@@ -16,7 +16,7 @@
     "predictions",
     "sports"
   ],
-  "skills": "./skills/",
+  "skills": "./.",
   "interface": {
     "displayName": "World Cup Picks Report",
     "shortDescription": "Generate evaluated World Cup scoreline reports.",
