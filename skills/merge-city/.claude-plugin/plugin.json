@@ -1,7 +1,7 @@
 {
   "name": "merge-city",
   "description": "Maintain agent presence and report confirmed work milestones through an already configured Merge City MCP during assigned work.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "Sebastian Huckleberry",
     "url": "https://github.com/sourishkrout"
